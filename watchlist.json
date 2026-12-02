@@ -350,10 +350,10 @@
    "cat": "equity"
   },
   {
-   "t": "^TOPX",
+   "t": "1306.T",
    "s": "TOPIX",
-   "th": "ดัชนี TOPIX ญี่ปุ่น",
-   "en": "TOPIX (Japan)",
+   "th": "TOPIX ญี่ปุ่น (ETF 1306 ตัวแทน)",
+   "en": "TOPIX (Japan, NEXT FUNDS ETF 1306)",
    "cat": "equity"
   },
   {
@@ -373,8 +373,8 @@
   {
    "t": "JFNAX",
    "s": "JFNAX",
-   "th": "กองทุน JFNAX",
-   "en": "JFNAX fund",
+   "th": "Janus Henderson Global Life Sciences (JFNAX)",
+   "en": "Janus Henderson Global Life Sciences Fund A",
    "cat": "equity"
   }
  ],
